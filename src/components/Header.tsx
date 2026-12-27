@@ -37,20 +37,20 @@ export function Header() {
           className="flex items-center gap-2.5 shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--cv-accent)] rounded-md"
         >
           {biz.logoUrl && !logoFailed ? (
-            <span className="inline-flex items-center justify-center bg-[#679c26] px-2.5 py-1.5 rounded-lg border border-[var(--cv-accent)]/45 shadow-sm">
+            <span className="inline-flex items-center justify-center bg-[#679C26] px-2 py-1 rounded-lg border border-[var(--cv-accent)]/40 shadow-sm">
               <img
                 src={resolveAssetUrl(biz.logoUrl)}
                 alt={biz.businessName}
                 referrerPolicy="no-referrer"
                 onError={() => setLogoFailed(true)}
-                className="h-9 sm:h-11 w-auto max-w-[185px] min-[420px]:max-w-[235px] sm:max-w-[275px] object-contain"
+                className="h-10 sm:h-12 w-auto max-w-[215px] min-[420px]:max-w-[275px] sm:max-w-[325px] object-contain"
               />
             </span>
           ) : (
             <div className="flex items-center gap-2.5">
               <BrandMark size="md" variant="dark" />
-              <span className="font-display font-normal text-base sm:text-xl tracking-wide text-white leading-tight truncate">
-                {biz.shortName}
+              <span className="font-display font-normal text-sm sm:text-lg tracking-wide text-white leading-tight">
+                {biz.businessName}
               </span>
             </div>
           )}

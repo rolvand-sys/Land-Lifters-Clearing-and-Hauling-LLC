@@ -195,7 +195,7 @@ export const translations: Record<Language, TranslationSchema> = {
       validationError: 'Please enter your name, a valid phone number, and property location.',
       successTitle: 'Quote Request Received',
       successMessage:
-        'Thank you! Dana and the Land Lifters Clearing and Hauling LLC crew will review your lot details and follow up promptly — or call (352) 302-0345.',
+        'Thank you! Dana and the Land Lifters Clearing and Hauling LLC crew will review your lot details and follow up promptly — or call (352) 302-0263.',
       successReset: 'Submit another project',
     },
     estimator: {
@@ -363,7 +363,7 @@ export const translations: Record<Language, TranslationSchema> = {
       dateLabel: 'Date',
       preparedByPrefix: 'Prepared by',
       licensedContractorNote:
-        'Land Lifters Clearing and Hauling LLC · Citrus Springs, FL 34433 · FL #L16000172398 · USDOT #3742066 · (352) 302-0345',
+        'Land Lifters Clearing and Hauling LLC · Citrus Springs, FL 34433 · FL #L16000172398 · USDOT #3742066 · (352) 302-0263',
       authorizedContractorLabel: 'Owner / Lead Operator',
     },
   },
@@ -400,7 +400,7 @@ export const translations: Record<Language, TranslationSchema> = {
       validationError: 'Por favor ingresa tu nombre, un teléfono válido y la ubicación del terreno.',
       successTitle: 'Solicitud Recibida',
       successMessage:
-        '¡Gracias! Dana y el equipo de Land Lifters Clearing and Hauling LLC revisarán tu terreno y te contactarán pronto — o llama al (352) 302-0345.',
+        '¡Gracias! Dana y el equipo de Land Lifters Clearing and Hauling LLC revisarán tu terreno y te contactarán pronto — o llama al (352) 302-0263.',
       successReset: 'Enviar otro proyecto',
     },
     estimator: {
@@ -568,7 +568,7 @@ export const translations: Record<Language, TranslationSchema> = {
       dateLabel: 'Fecha',
       preparedByPrefix: 'Preparado por',
       licensedContractorNote:
-        'Land Lifters Clearing and Hauling LLC · Citrus Springs, FL 34433 · FL #L16000172398 · USDOT #3742066 · (352) 302-0345',
+        'Land Lifters Clearing and Hauling LLC · Citrus Springs, FL 34433 · FL #L16000172398 · USDOT #3742066 · (352) 302-0263',
       authorizedContractorLabel: 'Propietario / Operador Principal',
     },
   },

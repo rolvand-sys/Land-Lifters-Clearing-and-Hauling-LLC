@@ -40,7 +40,7 @@ class AppErrorBoundary extends Component<
               Land Lifters Clearing and Hauling LLC
             </h1>
             <p className="text-sm text-neutral-600">
-              Citrus Springs, FL · (352) 302-0345
+              Citrus Springs, FL · (352) 302-0263
             </p>
             <button
               type="button"

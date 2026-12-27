@@ -21,7 +21,7 @@ interface FooterProps {
   onNavigateAdmin: () => void;
 }
 
-const GOOGLE_MAPS_URL = 'https://share.google/3YCERL2vmwgaWoh3x';
+const GOOGLE_MAPS_URL = 'https://share.google/mDOsOT2NVYdsf0OUJ';
 const FACEBOOK_URL = 'https://www.facebook.com/landlifters/';
 const STREET_ADDRESS = '8135 N Brook Way';
 const CITY_ZIP = 'Citrus Springs, FL 34433';
@@ -51,13 +51,13 @@ export function Footer({
           <div className="lg:col-span-4 space-y-4">
             <div className="flex flex-wrap items-center gap-3.5">
               {biz.logoUrl && !logoFailed ? (
-                <span className="inline-flex items-center justify-center bg-[#679c26] px-3 py-2 rounded-lg border border-[var(--cv-accent)]/45 shadow-md shrink-0">
+                <span className="inline-flex items-center justify-center bg-[#679C26] px-2.5 py-1.5 rounded-lg border border-[var(--cv-accent)]/45 shadow-md shrink-0">
                   <img
                     src={resolveAssetUrl(biz.logoUrl)}
                     alt={biz.businessName}
                     referrerPolicy="no-referrer"
                     onError={() => setLogoFailed(true)}
-                    className="h-11 w-auto max-w-[235px] object-contain shrink-0"
+                    className="h-12 w-auto max-w-[280px] object-contain shrink-0"
                   />
                 </span>
               ) : (
@@ -139,7 +139,7 @@ export function Footer({
                   aria-hidden="true"
                 />
                 <span className="text-xs text-[#FAF8F4]/85">
-                  5.0★ Rated · Citrus &amp; Marion Counties
+                  {biz.googleRating.toFixed(1)}★ ({biz.googleReviewCount} Google Reviews) · Citrus &amp; Marion Counties
                 </span>
               </li>
             </ul>
@@ -256,8 +256,8 @@ export function Footer({
                 </p>
                 <p className="text-xs text-[#D5DBD0]">
                   {language === 'es'
-                    ? 'Agenda una visita gratuita en sitio en el calendario o llama directamente a Dana G. Robbins al (352) 302-0345.'
-                    : 'Schedule your free on-site walkthrough on the calendar or call Dana G. Robbins directly at (352) 302-0345.'}
+                    ? 'Agenda una visita gratuita en sitio en el calendario o llama directamente a Dana G. Robbins al (352) 302-0263.'
+                    : 'Schedule your free on-site walkthrough on the calendar or call Dana G. Robbins directly at (352) 302-0263.'}
                 </p>
               </div>
               <div className="flex flex-wrap gap-1.5 shrink-0">

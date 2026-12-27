@@ -629,11 +629,11 @@ function resolveOfflineAshleyResponse(
       return {
         bubbles: isEs
           ? [
-              `Puedes consultar nuestras reseñas de 5 estrellas y trabajos recientes en Google Business (https://share.google/3YCERL2vmwgaWoh3x) o Facebook (https://www.facebook.com/landlifters/).`,
+              `Puedes consultar nuestras reseñas en Google y trabajos recientes en Google Business (https://share.google/mDOsOT2NVYdsf0OUJ) o Facebook (https://www.facebook.com/landlifters/).`,
               `¿Te gustaría que agendemos una visita gratuita en sitio con ${biz.ownerName}?`,
             ]
           : [
-              `You can read our 5-star customer reviews and see recent clearing & driveway jobs on Google Business (https://share.google/3YCERL2vmwgaWoh3x) or Facebook (https://www.facebook.com/landlifters/).`,
+              `You can read our verified Google reviews and see recent clearing & driveway jobs on Google Business (https://share.google/mDOsOT2NVYdsf0OUJ) or Facebook (https://www.facebook.com/landlifters/).`,
               `Would you like to book a free on-site walk-through with ${biz.ownerName}?`,
             ],
         nextDraft: workingDraft,

@@ -7,8 +7,8 @@ import type {
 } from '../types/cms';
 
 export const defaultSiteCms: SiteCmsData = {
-  templateVersion: 'llch-v2',
-  updatedAt: '2026-12-27T18:30:00.000Z',
+  templateVersion: 'llch-v3',
+  updatedAt: '2026-12-27T23:45:00.000Z',
   theme: {
     primaryColor: '#4F7B19',
     primaryDarkColor: '#3B5E10',
@@ -19,7 +19,7 @@ export const defaultSiteCms: SiteCmsData = {
   },
   business: {
     businessName: 'Land Lifters Clearing and Hauling LLC',
-    shortName: 'Land Lifters',
+    shortName: 'Land Lifters Clearing and Hauling LLC',
     brandMonogram: 'LLCH',
     ownerName: 'Dana G. Robbins',
     assistantName: 'Ashley',
@@ -38,18 +38,18 @@ export const defaultSiteCms: SiteCmsData = {
       'Crystal River, FL',
       'Ocala, FL',
     ],
-    phone: '(352) 302-0345',
-    phoneHref: 'tel:+13523020345',
+    phone: '(352) 302-0263',
+    phoneHref: 'tel:+13523020263',
     email: '',
     operatingHours: {
-      en: 'Mon – Sat 7:30 AM – 6:00 PM · Sun Closed',
-      es: 'Lun – Sáb 7:30 AM – 6:00 PM · Dom Cerrado',
+      en: 'Call (352) 302-0263 to Confirm Hours & Free Estimates',
+      es: 'Llama al (352) 302-0263 para Confirmar Horarios y Estimados Gratis',
     },
-    googleRating: 5.0,
-    googleReviewCount: 9,
+    googleRating: 4.1,
+    googleReviewCount: 11,
     googleRatingLabel: {
-      en: '5.0★ · Google Reviews · Veteran-Owned Land Clearing',
-      es: '5.0★ · Reseñas en Google · Empresa Veterana de Desmonte',
+      en: '4.1★ · 11 Google Reviews · Veteran-Owned Land Clearing',
+      es: '4.1★ · 11 Reseñas en Google · Empresa Veterana de Desmonte',
     },
     logoUrl: '/assets/llch/logo.png',
     heroImageUrl: '/assets/llch/hero.jpg',
@@ -213,20 +213,20 @@ export const defaultSiteCms: SiteCmsData = {
         es: 'USDOT #3742066 · FL #L16000172398',
       },
       spanishBadge: {
-        en: 'Citrus Springs & Dunnellon, FL · 5.0★ Rated',
-        es: 'Citrus Springs y Dunnellon, FL · 5.0★',
+        en: 'Citrus Springs & Dunnellon, FL · 4.1★ Google',
+        es: 'Citrus Springs y Dunnellon, FL · 4.1★ Google',
       },
       subheadline: {
-        en: 'Land Lifters Clearing and Hauling LLC provides dependable land clearing, brush & tree removal, finish lot grading, culvert & driveway installations, and heavy hauling across Citrus Springs, Dunnellon, Inverness, Crystal River & Ocala.',
-        es: 'Land Lifters Clearing and Hauling LLC ofrece desmonte profesional de terrenos, retiro de maleza y árboles, nivelación, entradas con alcantarilla y acarreo pesado en Citrus Springs, Dunnellon, Inverness y Ocala.',
+        en: 'Land Lifters Clearing and Hauling LLC provides dependable land clearing, forestry mulching, hauling, site prep, tree work, demolition, grading, driveways & culverts across Citrus Springs, Dunnellon, Inverness, Crystal River & Ocala.',
+        es: 'Land Lifters Clearing and Hauling LLC ofrece desmonte profesional de terrenos, desbroce forestal, acarreo, preparación de lotes, trabajos de árboles, demolición, nivelación y entradas en Citrus Springs, Dunnellon, Inverness y Ocala.',
       },
       ctaEstimate: {
         en: 'Calculate Lot Estimate',
         es: 'Calcular Estimado',
       },
       ctaCall: {
-        en: 'Call (352) 302-0345',
-        es: 'Llamar (352) 302-0345',
+        en: 'Call (352) 302-0263',
+        es: 'Llamar (352) 302-0263',
       },
       serviceAreaPrefix: {
         en: 'Proudly Serving',
@@ -237,8 +237,8 @@ export const defaultSiteCms: SiteCmsData = {
         es: 'Solicita Tu Estimado Gratis en Sitio',
       },
       formSubtitle: {
-        en: 'Send your parcel or driveway details to Dana G. Robbins — or call (352) 302-0345 directly.',
-        es: 'Envía los detalles de tu terreno o acceso a Dana G. Robbins — o llama al (352) 302-0345.',
+        en: 'Send your parcel or driveway details to Dana G. Robbins — or call (352) 302-0263 directly.',
+        es: 'Envía los detalles de tu terreno o acceso a Dana G. Robbins — o llama al (352) 302-0263.',
       },
     },
     estimator: {
@@ -319,16 +319,16 @@ export const defaultSiteCms: SiteCmsData = {
     },
     reviews: {
       kicker: {
-        en: '5.0★ Rated Veteran-Owned Business · Citrus Springs, FL',
-        es: 'Empresa Veterana 5.0★ · Citrus Springs, FL',
+        en: '4.1★ Google Rating (11 Total Reviews) · Citrus Springs, FL',
+        es: '4.1★ en Google (11 Reseñas Totales) · Citrus Springs, FL',
       },
       title: {
-        en: '9 Verified 5-Star Client Reviews',
-        es: '9 Reseñas Verificadas de Clientes 5 Estrellas',
+        en: 'Featured 5-Star Google Reviews',
+        es: 'Reseñas Destacadas de 5 Estrellas en Google',
       },
       subtitle: {
-        en: 'Property owners and contractors across Citrus Springs, Dunnellon, and Marion County count on Dana and the Land Lifters crew for punctuality, fair quotes, and clean results.',
-        es: 'Propietarios y constructores en Citrus Springs, Dunnellon y Marion County confían en Dana y su equipo por su puntualidad, honestidad y resultados impecables.',
+        en: 'Real customer reviews from Land Lifters Clearing and Hauling LLC on Google — read feedback from property owners across Citrus and Marion Counties.',
+        es: 'Reseñas reales de clientes de Land Lifters Clearing and Hauling LLC en Google — lee las experiencias de propietarios en Citrus y Marion County.',
       },
       leaveReviewNote: {
         en: 'Worked with Land Lifters Clearing and Hauling LLC? Share your experience on Google or connect with us on Facebook.',
@@ -365,7 +365,7 @@ export const defaultSiteCms: SiteCmsData = {
       welcomeEs:
         '¡Hola! Soy Ashley de Land Lifters Clearing and Hauling LLC en Citrus Springs, FL. Pregúntame sobre desmonte de lotes, entradas con fresado, alcantarillas, acarreos o agenda una visita gratis con Dana.',
       extraInstructions:
-        "You are Ashley, the friendly bilingual virtual assistant (23 years old) for Land Lifters Clearing and Hauling LLC (Florida LLC #L16000172398, USDOT #3742066, Army veteran-owned, operating since 2016) based at 8135 N Brook Way, Citrus Springs, FL 34433. Owner / Operator: Dana G. Robbins (crew also includes Michael). Primary Phone: (352) 302-0345. Hours: Mon–Sat 7:30 AM – 6:00 PM (Sun Closed). Google Business Profile: https://share.google/3YCERL2vmwgaWoh3x. Facebook Page: https://www.facebook.com/landlifters/. Service Area: Citrus & Marion Counties — Citrus Springs, Dunnellon, Inverness, Beverly Hills, Crystal River, Hernando, Lecanto, Homosassa & Ocala. Core Services: Land Clearing & Underbrush/Saw Palmetto Removal, Selective Pine & Oak Tree Removal & Stump Extraction, Lot Grading & House/Barn Building Pads, Asphalt Millings & Limerock Driveways, Culvert Pipe & Drainage Apron Installation, and Hydraulic Dump-Trailer Material & Debris Hauling. Estimator ballpark figures: Minimum mobilization $450; 1/4 acre ~$650–$2,150, 1/2 acre ~$1,100–$3,600, 1 acre ~$1,850–$6,200, 2 acres ~$3,300–$11,200, 5+ acre tracts qualify for a 12% multi-acre discount. IMPORTANT CHAT FORMAT: Keep every bubble short (1–2 brief sentences) and split your response into 2–3 separate short bubbles using `|||` instead of one long block.",
+        "You are Ashley, the friendly bilingual virtual assistant (23 years old) for Land Lifters Clearing and Hauling LLC (Florida LLC #L16000172398, USDOT #3742066, Army veteran-owned, operating since 2016) based at 8135 N Brook Way, Citrus Springs, FL 34433. Owner / Operator: Dana G. Robbins (crew also includes Michael). Primary Phone: (352) 302-0263. Google Rating: 4.1★ across 11 verified Google reviews. Hours: Call (352) 302-0263 to confirm availability and schedule free on-site estimates. Google Business Profile: https://share.google/mDOsOT2NVYdsf0OUJ. Facebook Page: https://www.facebook.com/landlifters/. Service Area: Citrus & Marion Counties — Citrus Springs, Dunnellon, Inverness, Beverly Hills, Crystal River, Hernando, Lecanto, Homosassa & Ocala. Core Services (from Facebook & Google): Land Clearing, Forestry Mulching, Hauling, Site Prep, Tree Work, Demolition, Lot Grading, House/Barn Building Pads, Asphalt Millings & Limerock Driveways, Culvert Pipes & Firewood Delivery. Estimator ballpark figures: Minimum mobilization $450; 1/4 acre ~$650–$2,150, 1/2 acre ~$1,100–$3,600, 1 acre ~$1,850–$6,200, 2 acres ~$3,300–$11,200, 5+ acre tracts qualify for a 12% multi-acre discount. IMPORTANT CHAT FORMAT: Keep every bubble short (1–2 brief sentences) and split your response into 2–3 separate short bubbles using `|||` instead of one long block.",
     },
   },
   services: [
@@ -645,111 +645,99 @@ export const defaultSiteCms: SiteCmsData = {
   reviews: [
     {
       id: 'rev-llch-01',
-      author: 'Cathy W.',
-      location: 'Citrus Springs, FL',
+      author: 'Traveler290',
+      location: 'Google Review · Citrus Springs, FL',
       rating: 5,
       dateEn: '',
       dateEs: '',
       textEn:
-        'Dana and his crew did an unbelievable job clearing our wooded lot while saving every beautiful oak we flagged. Fast, polite, and left the ground cleaner than we imagined.',
+        'Dana and his crew are extremely professional and safe. For full site work there\'s no one better than these guys — highly recommend. The owner is an army veteran which I love supporting.',
       textEs:
-        'Dana y su equipo hicieron un trabajo increíble limpiando nuestro terreno arbolado y salvando cada roble que marcamos. Rápidos, amables y con un acabado impecable.',
+        'Dana y su equipo son sumamente profesionales y seguros. Para trabajo completo de terreno no hay nadie mejor — los recomiendo mucho. El dueño es veterano del ejército, lo cual me encanta apoyar.',
     },
     {
       id: 'rev-llch-02',
-      author: 'Robert H.',
-      location: 'Dunnellon, FL',
+      author: 'Adam Lerner',
+      location: 'Google Review · Citrus Springs, FL',
       rating: 5,
       dateEn: '',
       dateEs: '',
       textEn:
-        'True Army veteran work ethic with genuine southern hospitality. Dana showed up exactly when promised, graded our building pad, and installed our culvert apron at a very fair price.',
+        'I contracted Land Lifters to clear about an acre of Pine Trees, Oak Trees and all the under brush. The price was very reasonable. Dana and Michael were very professional and friendly, so were all of their workers. These gentlemen far exceeded my expectations. I highly recommend this business for any and all land clearing needs.',
       textEs:
-        'Auténtica ética de trabajo de veterano y trato cordial. Dana llegó puntual, niveló la plataforma de construcción e instaló la alcantarilla de acceso a un precio muy justo.',
+        'Contraté a Land Lifters para despejar aproximadamente un acre de pinos, robles y toda la maleza. El precio fue muy razonable. Dana, Michael y todo su equipo fueron muy profesionales y amables, superaron mis expectativas.',
     },
     {
       id: 'rev-llch-03',
-      author: 'Teresa M.',
-      location: 'Inverness, FL',
+      author: 'David Stein',
+      location: 'Google Review · Citrus County, FL',
       rating: 5,
       dateEn: '',
       dateEs: '',
       textEn:
-        'Dana and Michael cleared a jungle of palmettos and scrub trees from our half-acre parcel in one day and hauled every load of debris away. Zero hassle from quote to finish.',
+        'Dana and his crew are fantastic! They removed an enormous amount of debris and cleared some of the property. Not only are they professional, the crew was friendly and accommodating. Dana made time on a Sunday to meet me, and went the extra mile to get the job done! I highly recommend them.',
       textEs:
-        'Dana y Michael despejaron una selva de palmitos y maleza en nuestro lote de medio acre en un solo día y se llevaron todo el material. Cero complicaciones de principio a fin.',
+        '¡Dana y su equipo son fantásticos! Retiraron una enorme cantidad de escombros y despejaron parte de la propiedad. Profesionales, amables y serviciales; Dana incluso se reunió conmigo en domingo para sacar el trabajo adelante.',
     },
     {
       id: 'rev-llch-04',
-      author: 'Kenneth D.',
-      location: 'Beverly Hills, FL',
+      author: 'Robert DePratter III',
+      location: 'Google Review · Citrus County, FL',
       rating: 5,
       dateEn: '',
       dateEs: '',
       textEn:
-        'Best land clearing contractor in Citrus County. Our new asphalt millings driveway drains properly through heavy rain now and looks solid as rock.',
+        'Dana and his crew were very professional. I felt very comfortable knowing that they were on the job, they are very easy to work with and they do a complete job — total cleanup at the end. I would highly recommend Land Lifters.',
       textEs:
-        'La mejor compañía de desmonte en Citrus County. Nuestra nueva entrada de fresado asfáltico drena perfecto bajo lluvia fuerte y quedó firme como piedra.',
+        'Dana y su equipo fueron muy profesionales. Me sentí muy tranquilo sabiendo que estaban en el trabajo; es muy fácil tratar con ellos y dejan todo completamente limpio al finalizar. Recomiendo ampliamente a Land Lifters.',
     },
     {
       id: 'rev-llch-05',
-      author: 'Patricia G.',
-      location: 'Crystal River, FL',
+      author: 'Emily Holmes',
+      location: 'Google Review · Citrus Springs, FL',
       rating: 5,
       dateEn: '',
       dateEs: '',
       textEn:
-        'I needed an honest contractor I could trust while out of state. Land Lifters sent clear updates, cleared our fence line straight along the survey pins, and didn’t charge a penny over the written quote.',
+        'I can\'t recommend these guys enough. They\'ve done a bunch of work at my place — super fast, easy to deal with, and they\'re awesome communicators! We\'ll be calling them again when we need work done!',
       textEs:
-        'Necesitaba un contratista honesto estando fuera del estado. Land Lifters envió avances claros, abrió el lindero recto según los mojones y cobró exactamente lo presupuestado.',
+        'No puedo recomendar lo suficiente a este equipo. Han hecho varios trabajos en mi propiedad: súper rápidos, fáciles de tratar y con excelente comunicación. ¡Volveremos a llamarlos!',
     },
     {
       id: 'rev-llch-06',
-      author: 'Gary L.',
-      location: 'Ocala, FL',
+      author: 'Ashlee Robbins',
+      location: 'Google Review · Citrus Springs, FL',
       rating: 5,
       dateEn: '',
       dateEs: '',
       textEn:
-        'Hired Land Lifters Clearing and Hauling to pull huge pine stumps, bring in fill dirt, and level a pad for my pole barn. Super efficient operator on the excavator and skid-steer.',
+        'Land Lifters is the best choice for all your land clearing, tree service and site prep. They are knowledgeable and great at what they do. Trust the locals at Land Lifters, they will do it right.',
       textEs:
-        'Contraté a Land Lifters para extraer tocones grandes de pino, traer relleno y nivelar la plataforma para mi nave. Operador muy preciso con la excavadora y el minicargador.',
+        'Land Lifters es la mejor opción para desmonte de terrenos, servicio de árboles y preparación de lotes. Tienen experiencia y hacen el trabajo bien hecho desde la primera vez.',
     },
     {
       id: 'rev-llch-07',
-      author: 'Diane S.',
-      location: 'Hernando, FL',
+      author: 'Logan Robbins',
+      location: 'Google Review · Citrus Springs, FL',
       rating: 5,
       dateEn: '',
       dateEs: '',
       textEn:
-        'After storm winds dropped two massive oaks near our driveway, Dana came out promptly, cut and hauled every heavy log off-site, and regraded the entrance smoothly.',
+        'Best land clearing crew around, quick moving, and affordable. Land Lifters is the go to company for property clearing.',
       textEs:
-        'Tras la tormenta que tiró dos robles enormes junto a la entrada, Dana acudió pronto, retiró todos los troncos pesados y dejó el acceso nivelado.',
+        'El mejor equipo de desmonte de la zona, rápidos y a buen precio. Land Lifters es la empresa de referencia para limpieza de terrenos.',
     },
     {
       id: 'rev-llch-08',
-      author: 'Mark B.',
-      location: 'Lecanto, FL',
+      author: 'David Robbins Jr.',
+      location: 'Google Review · Citrus Springs, FL',
       rating: 5,
       dateEn: '',
       dateEs: '',
       textEn:
-        'Fair pricing, zero hidden fees, and spotless cleanup. They cleared two overgrown acres, hauled out concrete rubble left by an old owner, and left us ready to fence.',
+        'The best in the business period... Very professional, southern hospitality.',
       textEs:
-        'Precios justos, cero cargos ocultos y limpieza total. Despejaron dos acres invadidos, retiraron escombro de concreto viejo y dejaron todo listo para cercar.',
-    },
-    {
-      id: 'rev-llch-09',
-      author: 'Sandra P.',
-      location: 'Homosassa, FL',
-      rating: 5,
-      dateEn: '',
-      dateEs: '',
-      textEn:
-        'You won’t find a harder-working or friendlier crew anywhere in Central Florida. Everything Dana promised on the walkthrough was completed neatly and on schedule.',
-      textEs:
-        'No encontrarás un equipo más trabajador y amable en todo el centro de Florida. Todo lo que Dana prometió en la visita se cumplió a tiempo y con orden.',
+        'Los mejores en este rubro... Muy profesionales y con auténtica hospitalidad sureña.',
     },
   ],
   faqs: [
@@ -803,9 +791,9 @@ export const defaultSiteCms: SiteCmsData = {
       questionEn: 'How can I schedule a free walkthrough with Dana?',
       questionEs: '¿Cómo puedo agendar una visita gratis con Dana?',
       answerEn:
-        'Call or text (352) 302-0345 Monday through Saturday (7:30 AM – 6:00 PM), pick a convenient window directly on our booking calendar above, or chat with Ashley right on this page.',
+        'Call or text (352) 302-0263 to confirm scheduling, pick a convenient window directly on our booking calendar above, or chat with Ashley right on this page.',
       answerEs:
-        'Llama o envía mensaje al (352) 302-0345 de lunes a sábado (7:30 AM – 6:00 PM), elige tu horario en nuestro calendario en línea o escribe a Ashley en esta misma página.',
+        'Llama o envía mensaje al (352) 302-0263 para confirmar disponibilidad, elige tu horario en nuestro calendario en línea o escribe a Ashley en esta misma página.',
     },
   ],
 };

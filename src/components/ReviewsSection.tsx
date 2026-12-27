@@ -2,8 +2,8 @@ import { ExternalLink, Facebook, Quote, ShieldCheck, Star } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { useCms } from '../context/CmsContext';
 
-const GOOGLE_REVIEWS_URL = 'https://share.google/3YCERL2vmwgaWoh3x';
-const GOOGLE_LEAVE_REVIEW_URL = 'https://share.google/3YCERL2vmwgaWoh3x';
+const GOOGLE_REVIEWS_URL = 'https://share.google/mDOsOT2NVYdsf0OUJ';
+const GOOGLE_LEAVE_REVIEW_URL = 'https://share.google/mDOsOT2NVYdsf0OUJ';
 const FACEBOOK_URL = 'https://www.facebook.com/landlifters/';
 
 export function ReviewsSection() {
@@ -15,7 +15,7 @@ export function ReviewsSection() {
 
   const hasReviews = reviews.length > 0;
   const reviewCount = biz.googleReviewCount || reviews.length;
-  const rating = biz.googleRating || 5.0;
+  const rating = biz.googleRating || 4.1;
 
   return (
     <section
@@ -51,14 +51,18 @@ export function ReviewsSection() {
                     aria-label={`${rating} out of 5 stars`}
                   >
                     {Array.from({ length: 5 }).map((_, i) => (
-                      <Star key={i} className="w-4 h-4 fill-current" aria-hidden="true" />
+                      <Star
+                        key={i}
+                        className={`w-4 h-4 ${i < Math.round(rating) ? 'fill-current' : 'text-[var(--cv-accent)]/35'}`}
+                        aria-hidden="true"
+                      />
                     ))}
                   </div>
                 </div>
                 <p className="text-xs font-mono text-[#D5DBD0]/90">
                   {language === 'es'
-                    ? `${reviewCount} reseñas verificadas`
-                    : `${reviewCount} verified client reviews`}
+                    ? `${reviewCount} reseñas en Google`
+                    : `${reviewCount} Google reviews`}
                 </p>
               </div>
               <a
